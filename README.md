@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Attendance AI Agency
 
-# Run and deploy your AI Studio app
+An AI-powered attendance and agency management platform with a modern, Apple-style design aesthetic.
 
-This contains everything you need to run your app locally.
+![Project Screenshot](components/assests/Gemini_Generated_Image_ins5h3ins5h3ins5.png)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1YTaZ5MaJMlVwy95V9050BTwcTnAiK8D2
+## Features
 
-## Run Locally
+- **Modern UI/UX**: Clean, minimalist design inspired by Apple's aesthetic.
+- **Hero Section**: Engaging landing page introduction.
+- **Feature Overview**: Detailed breakdown of platform capabilities.
+- **Exploration**: Interactive elements to explore the agency's offerings.
+- **Responsive Design**: Optimized for all devices.
 
-**Prerequisites:**  Node.js
+## Tech Stack
 
+- **Framework**: React with Vite
+- **Language**: TypeScript
+- **Styling**: CSS / Tailwind (if applicable, though I see CSS files generally)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Getting Started
+
+1.  **Install Dependencies**
+    ```bash
+    npm install
+    ```
+
+2.  **Run Locally**
+    ```bash
+    npm run dev
+    ```
+
+3.  **Build**
+    ```bash
+    npm run build
+    ```
